@@ -54,7 +54,7 @@ private:
         getline(cin, value);
 
         if (value.empty() || value.find('|') != string::npos)
-            throw runtime_error("Invalid or empty input.");
+            throw runtime_error("Invalid or empty Input.");
 
         return value;
     }
