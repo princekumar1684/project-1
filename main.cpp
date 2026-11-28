@@ -70,7 +70,7 @@ private:
 
         if (!(ss >> value) || (ss >> extra) ||
             value < low || value > high)
-            throw runtime_error("Enter a valid number.");
+            throw runtime_error("Enter a valid Number.");
 
         return value;
     }
